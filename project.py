@@ -1,25 +1,4 @@
-"""
-Hand Gesture Zombie Survival Game
-==================================
-Control a survivor with your webcam-tracked hand and fight off waves of
-zombies using real hand gestures (aim, shoot, reload, special attack, move).
 
-Tech stack: OpenCV (webcam), MediaPipe (hand tracking), Pygame (game engine).
-
-Run:
-    pip install pygame opencv-python mediapipe numpy
-    python zombie_gesture_game.py
-
-Keyboard fallback controls are always available (see README section printed
-in chat / docstring below):
-    A / Left Arrow  -> move left
-    D / Right Arrow -> move right
-    SPACE           -> shoot
-    R               -> reload
-    E               -> special attack
-    P               -> pause
-    ESC             -> quit
-"""
 
 import os
 import sys
